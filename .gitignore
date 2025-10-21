@@ -1,0 +1,22 @@
+# Virtual environments
+venv/
+
+# Downloaded files
+downloads/
+
+# Application logs
+app.log
+
+# Data files (extracted links) - keep if you want, otherwise uncomment
+data/extracted_links.csv
+
+# Byte-compiled / cache
+__pycache__/
+*.pyc
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
